@@ -31,6 +31,17 @@ A modern single-page application (SPA) for browsing guitar brands and their mode
 
 ### 1. Clone the repo
 
-```bash
-git clone https://github.com/your-username/guitar-shop.git
-cd guitar-shop
+git clone https://github.com/vullnetmrseli/my-guitar-app.git
+
+cd my-guitar-app
+
+### 2. Install dependencies
+
+npm install
+
+### 3. Start the development server
+
+npm start
+
+npm run dev // (Vite)
+
